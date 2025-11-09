@@ -1,0 +1,29 @@
+*{
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+section.con div.drass{
+     display: grid;
+     grid-template-columns: 1fr 1fr 1fr;
+    border-radius: 20px;
+    /* border: 1px solid rgba(0, 0,0, 0.4); */
+    padding: 20px;
+    
+    margin: 12px;
+}
+section.con div.drass img{
+    height: 300px;
+    width: 100%;
+    border: 1px solid rgba(0, 0,0, 0.4);
+    border-radius: 15px;
+    margin: 0 12px;
+}
+section.con h1{
+    text-align: center;
+}
+section.con div.drass div.boxs{
+   margin: 0 22px;
+    box-shadow: 12px 12px 12px black;
+}
+
